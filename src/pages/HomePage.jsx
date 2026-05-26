@@ -63,7 +63,7 @@ export default function HomePage() {
     return (
         <main className="mx-auto max-w-[1800px] px-4 py-5">
             <div className="grid grid-cols-1 gap-6 xl:grid-cols-[360px_1fr_320px]">
-                {/* LEFT PANEL */}
+                {/* Ліва панель */}
                 <aside
                     className="
             rounded-3xl border border-[#99B8BF]/25
@@ -119,7 +119,7 @@ export default function HomePage() {
                     </div>
                 </aside>
 
-                {/* CENTER */}
+                {/* Центр */}
                 <section
                     className="
             rounded-3xl border border-[#99B8BF]/25
@@ -128,9 +128,9 @@ export default function HomePage() {
             backdrop-blur-sm
           "
                 >
-                    {/* TOP CONTROLS */}
+                    {/* Кнопки для графа */}
                     <div className="mb-6 flex flex-wrap items-center gap-4">
-                        {/* graph type */}
+                        {/* неорієнтований/орієнтований */}
                         <div className="flex rounded-2xl bg-[#FFFFFF]/25
                          border-2 border-solid border-[#61808C]">
                             <button
@@ -166,7 +166,7 @@ export default function HomePage() {
                             </button>
                         </div>
 
-                        {/* physics */}
+                        {/* сили/статика */}
                         <div className="flex rounded-2xl bg-[#FFFFFF]
                         border-2 border-solid border-[#A62B1F]">
                             <button
@@ -204,7 +204,7 @@ export default function HomePage() {
 
                     </div>
 
-                    {/* CANVAS */}
+                    {/* Канвас */}
                     <div
                         className="
               relative flex min-h-[720px]
@@ -229,7 +229,7 @@ export default function HomePage() {
                     </div>
                 </section>
 
-                {/* RIGHT PANEL */}
+                {/* Права панель */}
                 <aside
                     className="
             rounded-3xl border border-[#99B8BF]/25
